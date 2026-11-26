@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es" class="intro-lock">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Lia Valentina · Funky Garden Party · Mis XV Años</title>
+    <meta name="description" content="Sábado 13 de febrero de 2027 · 3:30 p.m. · Villa [Nombre], Punta Cana. Te invito a celebrar mis XV años: una tarde llena de color, música y brillo.">
+    <meta name="theme-color" content="#63001F">
+    <!-- Vista previa al compartir por WhatsApp / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://invitavale.com/XV-Lia-Valentina/">
+    <meta property="og:site_name" content="Invitavale">
+    <meta property="og:title" content="Lia Valentina · Funky Garden Party 🪩🌺">
+    <meta property="og:description" content="Mis XV años · Sábado 13 de febrero de 2027 · Punta Cana. ¡Te espero!">
+    <meta property="og:image" content="https://invitavale.com/XV-Lia-Valentina/vista-previa.jpg">
+    <meta property="og:image:secure_url" content="https://invitavale.com/XV-Lia-Valentina/vista-previa.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Funky Garden Party · XV años de Lia Valentina">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://invitavale.com/XV-Lia-Valentina/vista-previa.jpg">
+    <meta property="og:locale" content="es_DO">
+    <link rel="preload" as="image" href="foto-portada.jpg">
+    <link rel="preload" as="image" href="elementos/forro.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="funky.css?v=1">
+</head>
+<body>
+<div class="page-bg" aria-hidden="true"></div>
+<div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
+
+<!-- Intro: el sobre se abre, sale la carta y la pluma escribe el mensaje -->
+<div id="intro" class="intro" role="button" tabindex="0" aria-label="Toca el sello para abrir la invitación de Lia Valentina">
+    <div class="ie-ondas" aria-hidden="true"></div>
+    <img class="ie-disco" src="elementos/disco.webp" alt="" aria-hidden="true">
+    <img class="ie-ramo" src="elementos/ramo-orquideas.webp" alt="" aria-hidden="true">
+    <img class="ie-rama" src="elementos/ramo-disco.webp" alt="" aria-hidden="true">
+    <div class="ie-stage">
+        <p class="ie-top">Los XV años de</p>
+        <p class="ie-para">Lia Valentina</p>
+        <div class="ie-env" id="ieEnv">
+            <div class="ie-back"></div>
+            <div class="ie-pocket" id="iePocket">
+                <div class="ie-letter" id="ieLetter">
+                    <img class="ie-neon" src="elementos/neon-party.webp" alt="">
+                    <div class="ie-lines">
+                        <p class="ie-l s"><span>Te invito a celebrar conmigo</span></p>
+                        <p class="ie-l s"><span>una tarde llena de color,</span></p>
+                        <p class="ie-l s"><span>música, brillo</span></p>
+                        <p class="ie-l s"><span>y momentos inolvidables</span></p>
+                        <p class="ie-l n"><span>Lia Valentina</span></p>
+                        <p class="ie-l d"><span>13 · Febrero · 2027</span></p>
+                    </div>
+                    <button class="ie-entrar" id="ieEntrar" type="button">Entrar a la invitación</button>
+                </div>
+            </div>
+            <div class="ie-front"></div>
+            <div class="ie-flap"><i class="fa"></i><i class="fb"></i></div>
+            <img class="ie-seal" src="elementos/sello-xv.webp" alt="" aria-hidden="true">
+        </div>
+        <p class="ie-hint">Toca el sello para abrir</p>
+    </div>
+    <div class="ie-dim" aria-hidden="true"></div>
+    <img class="ie-pluma" id="iePluma" src="elementos/pluma.webp" alt="" aria-hidden="true">
+</div>
+
+<audio id="bgMusic" src="musica.mp3" loop preload="auto"></audio>
+<div id="musicPlayer" class="music-player">
+    <button id="musicToggle" class="music-button" type="button" aria-label="Pausar o reproducir la música">
+        <svg id="volumeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none"></svg>
+    </button>
+</div>
+
+<main class="invite">
+
+    <!-- 1. PORTADA (cambiar foto-portada.jpg por la foto de Lia) -->
+    <section class="hero" data-glitter="30">
+        <img class="hero-bg" src="foto-portada.jpg" alt="Lia Valentina en sus XV años">
+        <div class="hero-tint"></div>
+        <img class="h-disco" src="elementos/disco.webp" alt="" aria-hidden="true">
+        <img class="h-ramo" src="elementos/ramo-orquideas.webp" alt="" aria-hidden="true">
+        <div class="hero-text">
+            <p class="kicker">Lia Valentina’s</p>
+            <h1 class="hero-tit"><span class="funky">Funky</span><span class="garden">Garden Party</span></h1>
+            <p class="kicker k2">Mis 15 años</p>
+            <div class="hfecha">
+                <p class="hf-dia">Sábado</p>
+                <div class="hf-row"><span>Febrero</span><b>13</b><span>2027</span></div>
+            </div>
+        </div>
+        <div class="scroll-hint" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- 2. PASE DE INVITADO (se llena con el enlace: ?n=Familia%20Pérez&p=2) -->
+    <section class="pase t-lima" id="pase">
+        <div class="pass card reveal">
+            <img class="pass-lazo" src="elementos/lazo-vino.webp" alt="">
+            <div class="pass-main">
+                <p class="kicker">Invitación personal</p>
+                <p class="fam" id="guestName">Familia Pérez</p>
+                <span class="mini-div" aria-hidden="true"></span>
+                <p class="msg">Me encantaría que vivas conmigo esta tarde de flores, disco y mucho brillo</p>
+            </div>
+            <div class="pass-stub" id="guestStub">
+                <span class="kicker">Válida para</span>
+                <b id="guestSeats">2</b>
+                <span class="kicker" id="guestSeatsTxt">personas</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FECHA + CUENTA REGRESIVA -->
+    <section class="fecha t-ruby" data-glitter="70" data-disco="16">
+        <img class="f-disco l" src="elementos/disco.webp" alt="" aria-hidden="true">
+        <img class="f-disco r" src="elementos/disco-mini.webp" alt="" aria-hidden="true">
+        <p class="kicker reveal">Reserva la fecha</p>
+        <h2 class="title reveal">Mi gran día</h2>
+        <div class="baile reveal">
+            <p class="b-dia">Sábado</p>
+            <div class="b-row"><span>Febrero</span><b>13</b><span>2027</span></div>
+            <p class="b-hora">a las 3:30 de la tarde</p>
+        </div>
+        <div class="cal card reveal">
+            <p class="m">Febrero 2027</p>
+            <div class="g">
+                <span class="h">L</span><span class="h">M</span><span class="h">M</span><span class="h">J</span><span class="h">V</span><span class="h">S</span><span class="h">D</span>
+                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+                <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span class="on">13</span><span>14</span>
+                <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
+                <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+            </div>
+        </div>
+        <p class="faltan reveal">Faltan</p>
+        <div class="cd reveal">
+            <div><b id="days">00</b><small>Días</small></div>
+            <div><b id="hours">00</b><small>Horas</small></div>
+            <div><b id="minutes">00</b><small>Min</small></div>
+            <div><b id="seconds">00</b><small>Seg</small></div>
+        </div>
+        <a class="btn btn-crema reveal" data-link="calendario" href="#" target="_blank" rel="noopener">Agendar en mi calendario</a>
+    </section>
+
+    <!-- 5. UBICACIÓN -->
+    <section class="lugar t-crema" id="ubicacion">
+        <p class="kicker reveal">La celebración</p>
+        <h2 class="title reveal">Ubicación</h2>
+        <div class="card lugar-card reveal">
+            <img class="lugar-arco" id="lugarImg" src="elementos/arco.webp" alt="">
+            <p class="aqui"><svg width="12" height="16" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 0C7.6 0 0 7.4 0 16.6 0 29 17 44 17 44s17-15 17-27.4C34 7.4 26.4 0 17 0z" fill="#B80C55"/><circle cx="17" cy="16" r="7" fill="#FBF2E6"/></svg>¡Aquí será la fiesta!</p>
+            <p class="vn" id="lugarNombre">Villa [Nombre]</p>
+            <p class="va" id="lugarZona">Punta Cana</p>
+            <div class="fdate">
+                <div><small>Sábado</small><b>13</b><small>Febrero</small></div>
+                <span class="vl"></span>
+                <div><small>Hora</small><b>3:30</b><small>p.m.</small></div>
+            </div>
+            <a class="btn btn-ruby" data-link="mapa" href="#" target="_blank" rel="noopener"><svg width="13" height="17" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 0C7.6 0 0 7.4 0 16.6 0 29 17 44 17 44s17-15 17-27.4C34 7.4 26.4 0 17 0z" fill="currentColor"/><circle cx="17" cy="16" r="6.5" fill="#63001F"/></svg>Ver ubicación</a>
+        </div>
+    </section>
+
+    <!-- 6. CRONOGRAMA (editar horas y textos aquí) -->
+    <section class="itin t-lima">
+        <p class="kicker reveal">Programa de la tarde</p>
+        <h2 class="title reveal">Cronograma</h2>
+        <div class="card itin-card reveal">
+        <div class="tl" id="timeline">
+            <span class="tl-fill" aria-hidden="true"></span>
+            <div class="ti reveal from-l"><div class="ic"><img class="anim-float" src="elementos/coctel.webp" alt=""></div><span class="dot"></span><div class="tx l"><b>3:30 PM</b><span>Bienvenida &amp; Recepción</span><small>DJ · Cócteles · Photos</small></div></div>
+            <div class="ti reveal from-r"><div class="tx r"><b>4:15 PM</b><span>Presentación de Lia</span><small>El momento más esperado</small></div><span class="dot"></span><div class="ic"><img class="anim-pulse" src="elementos/sello-xv.webp" alt=""></div></div>
+            <div class="ti reveal from-l"><div class="ic"><img class="anim-spin" src="elementos/vinilo.webp" alt=""></div><span class="dot"></span><div class="tx l"><b>4:30 PM</b><span>Baile especial con papá</span></div></div>
+            <div class="ti reveal from-r"><div class="tx r"><b>5:30 PM</b><span>Orquesta</span><small>Primer set</small></div><span class="dot"></span><div class="ic"><img class="anim-sway" src="elementos/disco-mini.webp" alt=""></div></div>
+            <div class="ti reveal from-l"><div class="ic"><img class="anim-float" src="elementos/copas.webp" alt=""></div><span class="dot"></span><div class="tx l"><b>6:15 PM</b><span>Buffet</span></div></div>
+            <div class="ti reveal from-r"><div class="tx r"><b>7:00 PM</b><span>Orquesta</span><small>Segundo set</small></div><span class="dot"></span><div class="ic"><img class="anim-sway" src="elementos/lentes.webp" alt=""></div></div>
+            <div class="ti reveal from-l"><div class="ic"><svg class="anim-float ico-svg" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6c2 3 3 5 0 8-3-3-2-5 0-8z" fill="#E9A63B"/><rect x="30.5" y="13" width="3" height="9" rx="1.5" fill="#F6C9D6"/><path d="M14 30c0-4 3-7 7-7h22c4 0 7 3 7 7v6H14z" fill="#F6C9D6"/><path d="M14 33c3 3 6 3 9 0s6-3 9 0 6 3 9 0 6-3 9 0v4H14z" fill="#B80C55"/><path d="M9 44c0-4 3-7 7-7h32c4 0 7 3 7 7v12H9z" fill="#FBF2E6" stroke="#E7B9C6"/><path d="M9 46c3.5 3 7 3 10.5 0s7-3 10.5 0 7 3 10.5 0 7-3 10.5 0 3.5 3 3.5 3v-6H9z" fill="#7D7F2E"/><rect x="5" y="56" width="54" height="4" rx="2" fill="#63001F"/></svg></div><span class="dot"></span><div class="tx l"><b>7:45 PM</b><span>Momento del Pastel</span></div></div>
+            <div class="ti reveal from-r"><div class="tx r"><b>8:45 PM</b><span>Hora Loca</span><small>Glitz Edition</small></div><span class="dot"></span><div class="ic wide"><img class="anim-neon" src="elementos/neon-party.webp" alt=""></div></div>
+            <div class="ti reveal from-l"><div class="ic"><svg class="anim-bus ico-svg" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="36" rx="8" fill="#B80C55"/><rect x="6" y="38" width="52" height="10" rx="3" fill="#63001F"/><rect x="11" y="17" width="12" height="12" rx="2" fill="#FBF2E6"/><rect x="26" y="17" width="12" height="12" rx="2" fill="#FBF2E6"/><rect x="41" y="17" width="12" height="12" rx="2" fill="#FBF2E6"/><rect x="11" y="32" width="42" height="3" rx="1.5" fill="#F6C9D6"/><circle cx="18" cy="50" r="6" fill="#3F1521"/><circle cx="18" cy="50" r="2.4" fill="#C9C23A"/><circle cx="46" cy="50" r="6" fill="#3F1521"/><circle cx="46" cy="50" r="2.4" fill="#C9C23A"/><rect x="52" y="40" width="5" height="4" rx="1" fill="#E9A63B"/></svg></div><span class="dot"></span><div class="tx l"><b>9:30 PM</b><span>Fin del evento</span><small>Salida del autobús a Punta Cana</small></div></div>
+        </div>
+        </div>
+    </section>
+
+    <!-- 7. DRESS CODE -->
+    <section class="det t-crema">
+        <p class="kicker reveal">Para tener en cuenta</p>
+        <h2 class="title reveal">Dress Code</h2>
+        <div class="card dcard reveal">
+            <div class="stx">
+                <p class="kicker">Código de vestimenta</p>
+                <p class="fm">Funky Chic</p>
+                <p>Un look fresco, juvenil y con personalidad.</p>
+                <button class="btn btn-ruby" type="button" onclick="openModal('dresscodeModal')">Ver más</button>
+            </div>
+            <div class="dill"><img class="d-pluma anim-sway" src="elementos/pluma.webp" alt=""><img class="d-lentes anim-float" src="elementos/lentes.webp" alt=""></div>
+        </div>
+        <div class="dc-colores reveal" aria-label="Paleta sugerida">
+            <i style="background:#63001F"></i><i style="background:#D63A82"></i><i style="background:#EE8FB0"></i><i style="background:#7D7F2E"></i><i style="background:#F6E7CF"></i>
+        </div>
+        <div class="aviso reveal">
+            <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="#B80C55" stroke-width="2"/><line x1="5.5" y1="5.5" x2="18.5" y2="18.5" stroke="#B80C55" stroke-width="2"/></svg>
+            <p><b>Amarillo y dorado</b> son colores exclusivos de Lia. Por favor, evita utilizarlos.</p>
+        </div>
+    </section>
+
+    <!-- 8. TRANSPORTE -->
+    <section class="trans t-ruby" data-glitter="40">
+        <p class="kicker reveal">Desde Punta Cana</p>
+        <h2 class="title reveal">Transporte</h2>
+        <div class="card trans-card reveal">
+            <svg class="trans-bus anim-bus" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="36" rx="8" fill="#B80C55"/><rect x="6" y="38" width="52" height="10" rx="3" fill="#63001F"/><rect x="11" y="17" width="12" height="12" rx="2" fill="#FBF2E6"/><rect x="26" y="17" width="12" height="12" rx="2" fill="#FBF2E6"/><rect x="41" y="17" width="12" height="12" rx="2" fill="#FBF2E6"/><rect x="11" y="32" width="42" height="3" rx="1.5" fill="#F6C9D6"/><circle cx="18" cy="50" r="6" fill="#3F1521"/><circle cx="18" cy="50" r="2.4" fill="#C9C23A"/><circle cx="46" cy="50" r="6" fill="#3F1521"/><circle cx="46" cy="50" r="2.4" fill="#C9C23A"/><rect x="52" y="40" width="5" height="4" rx="1" fill="#E9A63B"/></svg>
+            <p class="t-punto"><small>Punto de encuentro</small>BlueMall Punta Cana</p>
+            <ul class="t-horas">
+                <li><span>Autobús disponible desde</span><b>2:00 PM</b></li>
+                <li><span>Salida hacia el evento</span><b>2:30 PM</b></li>
+                <li><span>Regreso a Punta Cana</span><b>9:30 PM</b></li>
+            </ul>
+            <a class="btn btn-oliva" data-link="encuentro" href="#" target="_blank" rel="noopener"><svg width="13" height="17" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 0C7.6 0 0 7.4 0 16.6 0 29 17 44 17 44s17-15 17-27.4C34 7.4 26.4 0 17 0z" fill="currentColor"/><circle cx="17" cy="16" r="6.5" fill="#5E6020"/></svg>Ver punto de encuentro</a>
+        </div>
+    </section>
+
+    <!-- 9. REGALO -->
+    <section class="gift t-crema">
+        <p class="kicker reveal">Mesa de regalos</p>
+        <h2 class="title reveal">Un detalle para Lia</h2>
+        <div class="card gift-card reveal">
+            <img class="gift-lazo anim-float" src="elementos/lazo-oliva.webp" alt="">
+            <p class="sub">Tu presencia es mi mejor regalo. Si deseas tener un detalle especial, puedes hacerlo a través de mi cuenta de ahorros.</p>
+            <button class="btn btn-ruby" type="button" onclick="openModal('regaloModal')"><svg width="18" height="14" viewBox="0 0 24 18" aria-hidden="true"><rect x="1" y="1" width="22" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><line x1="1" y1="6" x2="23" y2="6" stroke="currentColor" stroke-width="2.4"/><line x1="5" y1="12" x2="10" y2="12" stroke="currentColor" stroke-width="2"/></svg>Realizar regalo</button>
+            <p class="gift-nota">(Cuenta de Lia)</p>
+        </div>
+    </section>
+
+    <!-- 10. CONFIRMA TU ASISTENCIA -->
+    <section class="rsvp t-lima">
+        <p class="kicker reveal">RSVP</p>
+        <h2 class="title reveal">Confirma tu<br>asistencia</h2>
+        <div class="card rsvp-card reveal">
+            <img class="rsvp-sobre anim-float" src="elementos/sobre.webp" alt="">
+            <p class="rsvp-msg">Por favor, confirma antes del</p>
+            <p class="rsvp-fecha">1 de febrero de 2027</p>
+            <a class="btn btn-ruby btn-wa" data-link="whatsapp" href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>Confirmar asistencia</a>
+            <div class="rsvp-pase">
+                <svg width="26" height="20" viewBox="0 0 32 24" aria-hidden="true"><circle cx="11" cy="7" r="4.5" fill="none" stroke="#B80C55" stroke-width="2"/><circle cx="22" cy="8" r="3.6" fill="none" stroke="#B80C55" stroke-width="2"/><path d="M3 22c0-4.5 3.6-8 8-8s8 3.5 8 8M18 21c.5-3.6 2.4-6 5-6 3 0 5.5 2.6 6 6.5" fill="none" stroke="#B80C55" stroke-width="2" stroke-linecap="round"/></svg>
+                <p>Invitación válida para<b id="rsvpSeats">2 personas</b></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. PIE -->
+    <footer class="foot t-ruby" data-glitter="50" data-disco="10">
+        <img class="foot-luces" src="elementos/luces.webp" alt="" aria-hidden="true">
+        <img class="foot-ramo reveal pop" src="elementos/ramo-disco.webp" alt="">
+        <p class="verse reveal">«Gracias por ser parte<br>de mi Funky Garden Party.»</p>
+        <p class="con">Con cariño,</p>
+        <p class="nm">Lia Valentina</p>
+        <img class="foot-div" src="elementos/divisor.webp" alt="" aria-hidden="true">
+        <p class="kicker">13 · Febrero · 2027</p>
+        <a class="credit" href="https://invitavale.com" target="_blank" rel="noopener">invitavale.com</a>
+    </footer>
+</main>
+
+<!-- Modal: dress code -->
+<div id="dresscodeModal" class="modal-overlay" onclick="closeModal(event,'dresscodeModal')">
+    <div class="modal-card card" onclick="event.stopPropagation()">
+        <button class="modal-close" type="button" onclick="closeModal(null,'dresscodeModal')" aria-label="Cerrar">&times;</button>
+        <p class="kicker">Dress code</p>
+        <h3>Funky Chic</h3>
+        <p>Un look fresco, juvenil y con personalidad. Colores vibrantes, estampados, texturas y brillo.</p>
+        <div class="dc-colores">
+            <i style="background:#63001F"></i><i style="background:#D63A82"></i><i style="background:#EE8FB0"></i><i style="background:#7D7F2E"></i><i style="background:#F6E7CF"></i>
+        </div>
+        <div class="dc-quien">
+            <p><b>Girls:</b> vestidos cortos, conjuntos o jumpsuits con brillo y mucho estilo.</p>
+            <p><b>Boys:</b> camisas de lino, algodón o satén, con pantalón largo o bermuda elegante.</p>
+        </div>
+        <div class="aviso">
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="#B80C55" stroke-width="2"/><line x1="5.5" y1="5.5" x2="18.5" y2="18.5" stroke="#B80C55" stroke-width="2"/></svg>
+            <p><b>Amarillo y dorado</b> son colores exclusivos de Lia. Por favor, evita utilizarlos.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: cuenta para el regalo (datos en CONFIG dentro de funky.js) -->
+<div id="regaloModal" class="modal-overlay" onclick="closeModal(event,'regaloModal')">
+    <div class="modal-card card" onclick="event.stopPropagation()">
+        <button class="modal-close" type="button" onclick="closeModal(null,'regaloModal')" aria-label="Cerrar">&times;</button>
+        <img class="modal-lazo" src="elementos/lazo-vino.webp" alt="">
+        <p class="kicker">Cuenta de ahorros</p>
+        <h3>Un detalle para Lia</h3>
+        <ul class="banco">
+            <li><small>Banco</small><span id="bBanco"></span></li>
+            <li><small>Tipo de cuenta</small><span id="bTipo"></span></li>
+            <li><small>Número de cuenta</small><span id="bCuenta"></span></li>
+            <li><small>A nombre de</small><span id="bTitular"></span></li>
+        </ul>
+        <button class="btn btn-ruby" type="button" onclick="copiarCuenta()">Copiar número de cuenta</button>
+        <p class="gracias">¡Gracias por tu cariño!</p>
+    </div>
+</div>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="funky.js?v=1" defer></script>
+</body>
+</html>
