@@ -359,6 +359,7 @@ html.intro-done .h-ramo{animation:baja 1.6s cubic-bezier(.22,.61,.36,1) .3s both
 .banco li{display:flex;flex-direction:column;padding:9px 6px;border-bottom:1px dashed rgba(214,58,130,.35)}
 .banco small{font-family:var(--caps);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--oliva)}
 .banco span{font-family:var(--display);font-weight:600;font-size:18px;color:var(--ruby);word-break:break-word}
+.banco span.banco-largo{font-size:14.5px;word-break:break-all}
 .gracias{font-family:var(--script);font-size:30px;color:var(--magenta);margin-top:14px}
 .toast{position:fixed;left:50%;bottom:calc(80px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);z-index:30000;background:var(--ruby);color:var(--crema);font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.06em;padding:12px 20px;border-radius:999px;opacity:0;transition:opacity .3s ease,transform .3s ease;pointer-events:none;box-shadow:0 8px 20px rgba(0,0,0,.3)}
 .toast.show{opacity:1;transform:translate(-50%,0)}

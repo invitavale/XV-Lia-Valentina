@@ -14,10 +14,12 @@ const CONFIG = {
     whatsapp:    '1809XXXXXXX',                  // ← número para confirmar (solo dígitos, con 1 delante)
     pases:       2,                              // personas por invitación si el enlace no trae ?p=
     banco: {                                     // ← datos de la cuenta de ahorros de Lia
-        banco:   '[Banco]',
-        tipo:    'Cuenta de ahorros',
-        cuenta:  '[0000000000]',
-        titular: 'Lia Valentina [Apellido]'
+        banco:    'Banco BHD',
+        tipo:     'Cuenta de ahorros RD$',
+        cuenta:   '42729160019',
+        estandar: 'DO02BCBH00000000042729160019',
+        titular:  'Lidice Almodovar',
+        correo:   'lidicealmodovar@gmail.com'
     }
 };
 
@@ -71,6 +73,8 @@ function setupData() {
     document.getElementById('bTipo').textContent = b.tipo;
     document.getElementById('bCuenta').textContent = b.cuenta;
     document.getElementById('bTitular').textContent = b.titular;
+    document.getElementById('bEstandar').textContent = b.estandar;
+    document.getElementById('bCorreo').textContent = b.correo;
 }
 
 // ---------- Intro: sobre que se abre y pluma que escribe ----------
