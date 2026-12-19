@@ -122,6 +122,14 @@ html.intro-lock,html.intro-lock body{overflow:hidden}
 .ie-entrar{margin-top:14px;font-family:var(--sans);font-weight:600;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;padding:12px 20px;border-radius:999px;color:var(--crema);
   background:linear-gradient(180deg,#8C0A3A,var(--ruby));opacity:0;transform:translateY(6px);pointer-events:none;transition:opacity .6s ease,transform .6s ease}
 .intro.written .ie-entrar{opacity:1;transform:none;pointer-events:auto;animation:latido 2.4s ease-in-out infinite}
+/* Entrar: solo texto, sin fondo ni borde */
+.ie-entrar{background:none!important;border:0;box-shadow:none;padding:6px 8px;font-size:9px;color:var(--ruby);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(214,58,130,.6)}
+.intro.written .ie-entrar{animation:entrarPulso 2.4s ease-in-out infinite}
+@keyframes entrarPulso{0%,100%{opacity:1}50%{opacity:.55}}
+/* Fotos del dress code */
+.dc-fotos{margin-top:18px}
+.dc-fotos .kicker{margin:14px 0 8px}
+.dc-fotos img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 18px rgba(63,21,33,.18)}
 .ie-front{position:absolute;inset:0;z-index:4;border-radius:0 0 8px 8px;
   background:linear-gradient(160deg,#C4155E,#A50C4C 55%,#8E0A42);
   clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);filter:drop-shadow(0 -2px 3px rgba(0,0,0,.2))}

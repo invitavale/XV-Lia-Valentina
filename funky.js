@@ -11,7 +11,7 @@ const CONFIG = {
     lugarZona:   'Punta Cana',
     mapa:        'https://maps.app.goo.gl/ff1iddVJnc4Lwgoj8',               // ← link de la villa
     encuentro:   'https://www.google.com/maps/search/?api=1&query=BlueMall%20Punta%20Cana',  // punto de encuentro del autobús
-    whatsapp:    '1809XXXXXXX',                  // ← número para confirmar (solo dígitos, con 1 delante)
+    whatsapp:    '18092234351',                  // ← número para confirmar (solo dígitos, con 1 delante)
     pases:       2,                              // personas por invitación si el enlace no trae ?p=
     banco: {                                     // ← datos de la cuenta de ahorros de Lia
         banco:    'Banco BHD',
@@ -350,7 +350,7 @@ function calendarUrl() {
 }
 function whatsappUrl() {
     const num = String(CONFIG.whatsapp).replace(/\D/g, '');
-    let msg = '¡Hola! Confirmo mi asistencia a la Funky Garden Party de Lia Valentina 🪩🌺';
+    let msg = 'Confirmo mi asistencia';
     if (guest.name) msg += `\nInvitado: ${guest.name}`;
     msg += `\nPersonas: ${guest.seats}`;
     return 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg);
