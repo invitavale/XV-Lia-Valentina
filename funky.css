@@ -386,3 +386,17 @@ html.intro-done .h-ramo{animation:baja 1.6s cubic-bezier(.22,.61,.36,1) .3s both
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* Cierre del cronograma: la fiesta sigue */
+.party-sigue{text-align:center;padding-top:6px}
+.ps-linea{display:block;height:1px;margin:22px 6% 24px;background:rgba(214,58,130,.55)}
+.ps-tit{position:relative;font-family:var(--script);font-size:44px;line-height:1.05;color:var(--magenta);padding:0 34px}
+.ps-rayos{position:absolute;top:50%;width:26px;height:36px;margin-top:-18px}
+.ps-rayos.l{left:2px}.ps-rayos.r{right:2px;transform:scaleX(-1)}
+.ps-sub{font-family:var(--display);font-style:italic;font-size:18px;color:var(--ruby);margin-top:12px}
+.ps-mejor{margin-top:10px}
+.ps-mejor span{display:inline-block;font-family:var(--display);font-style:italic;font-weight:600;font-size:19px;color:var(--ruby);padding:5px 16px;border-radius:6px;background:rgba(201,194,58,.45);transform:rotate(-1deg)}
+.ps-disco{position:relative;width:96px;margin:18px auto 4px}
+.ps-disco>img:first-child{width:96px;display:block}
+.ps-est{position:absolute;width:26px}
+.ps-est.a{left:-34px;top:18px}.ps-est.b{right:-34px;top:6px;width:20px}
