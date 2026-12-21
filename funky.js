@@ -7,7 +7,7 @@ const CONFIG = {
     fechaEvento: '2027-02-13T15:30:00',          // fecha y hora de la fiesta (cuenta regresiva)
     fechaFin:    '2027-02-13T21:30:00',          // para "Agendar" en el calendario
     titulo:      'XV Años de Lia Valentina · Funky Garden Party',
-    lugarNombre: 'Villa [Nombre]',               // ← nombre de la villa
+    lugarNombre: 'Villa Benerito',               // ← nombre de la villa
     lugarZona:   'Punta Cana',
     mapa:        'https://maps.app.goo.gl/ff1iddVJnc4Lwgoj8',               // ← link de la villa
     encuentro:   'https://www.google.com/maps/search/?api=1&query=BlueMall%20Punta%20Cana',  // punto de encuentro del autobús

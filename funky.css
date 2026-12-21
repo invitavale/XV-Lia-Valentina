@@ -159,7 +159,7 @@ html.intro-lock,html.intro-lock body{overflow:hidden}
    1. PORTADA: foto a pantalla completa + adornos funky
    ========================================================= */
 .hero{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:100vh;min-height:100svh;background:var(--vino);color:var(--crema)}
-.hero-bg{position:absolute!important;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;z-index:0!important}
+.hero-bg{position:absolute!important;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 25%;z-index:0!important}
 .hero-tint{position:absolute!important;inset:0;z-index:1!important;background:linear-gradient(180deg,rgba(63,21,33,.25) 0%,transparent 22%,transparent 42%,rgba(99,0,31,.55) 62%,rgba(63,21,33,.92) 100%)}
 .h-disco{position:absolute!important;left:-18px;top:-26px;width:118px;z-index:3!important;transform-origin:50% 0;animation:mece 5s ease-in-out infinite;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
 .h-ramo{position:absolute!important;right:-30px;top:-22px;width:165px;z-index:3!important;filter:drop-shadow(0 8px 16px rgba(0,0,0,.35))}
