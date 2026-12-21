@@ -9,7 +9,7 @@ const CONFIG = {
     titulo:      'XV Años de Lia Valentina · Funky Garden Party',
     lugarNombre: 'Villa Benerito',               // ← nombre de la villa
     lugarZona:   'Punta Cana',
-    mapa:        'https://maps.app.goo.gl/ff1iddVJnc4Lwgoj8',               // ← link de la villa
+    mapa:        'https://maps.app.goo.gl/KtzHwk5G8R9zaKAs9',               // ← link de la villa
     encuentro:   'https://www.google.com/maps/search/?api=1&query=BlueMall%20Punta%20Cana',  // punto de encuentro del autobús
     whatsapp:    '18092234351',                  // ← número para confirmar (solo dígitos, con 1 delante)
     pases:       2,                              // personas por invitación si el enlace no trae ?p=
